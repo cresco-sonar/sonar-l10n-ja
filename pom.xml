@@ -4,7 +4,7 @@
   <groupId>jp.co.cresco.sonar.plugins.l10n</groupId>
   <artifactId>sonar-l10n-ja-plugin</artifactId>
   <packaging>sonar-plugin</packaging>
-  <version>26.1-SNAPSHOT</version>
+  <version>2026.1-SNAPSHOT</version>
   <name>L10n :: Japanese Pack</name>
   <url>https://github.com/cresco-sonar/sonar-l10n-ja</url>
   <inceptionYear>2025</inceptionYear>
@@ -24,7 +24,7 @@
     <connection>scm:git:https://github.com/cresco-sonar/sonar-l10n-ja.git</connection>
     <developerConnection>scm:git:https://github.com/cresco-sonar/sonar-l10n-ja.git</developerConnection>
     <url>https://github.com/cresco-sonar/sonar-l10n-ja</url>
-    <tag>sonar-l10n-ja-plugin-25.12</tag>
+    <tag>sonar-l10n-ja-plugin-2026.1</tag>
   </scm>
   <issueManagement>
     <system>GitHub Issues</system>
