@@ -24,7 +24,7 @@
     <connection>scm:git:https://github.com/cresco-sonar/sonar-l10n-ja.git</connection>
     <developerConnection>scm:git:https://github.com/cresco-sonar/sonar-l10n-ja.git</developerConnection>
     <url>https://github.com/cresco-sonar/sonar-l10n-ja</url>
-    <tag>sonar-l10n-ja-plugin-2026.3</tag>
+    <tag>sonar-l10n-ja-plugin-2026.4</tag>
   </scm>
   <issueManagement>
     <system>GitHub Issues</system>
